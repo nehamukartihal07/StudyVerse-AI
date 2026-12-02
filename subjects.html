@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyVerse | Subjects</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <main class="main-content">
+
+    <header class="dashboard-header">
+        <a href="dashboard.html" class="nav-link">
+            ← Back to Dashboard
+        </a>
+    </header>
+
+    <section class="welcome-section">
+        <div>
+            <p class="welcome-date">YOUR LEARNING SPACE</p>
+            <h1>My <span>Subjects</span></h1>
+            <p class="welcome-description">
+                Organize your learning, one subject at a time.
+            </p>
+        </div>
+    </section>
+
+<section class="subjects-section">
+
+    <div class="section-heading">
+        <div>
+            <h2>All Subjects</h2>
+            <p>Manage your subjects and track your learning progress.</p>
+        </div>
+
+        <button type="button" id="addSubjectBtn">
+            + Add Subject
+        </button>
+    </div>
+
+    <div class="subjects-grid" id="subjectsGrid">
+        <!-- Subject cards will appear here -->
+    </div>
+
+<!-- Add Subject Popup -->
+<div class="modal-overlay" id="subjectModal">
+
+    <div class="subject-modal">
+
+        <div class="modal-header">
+            <div>
+                <h2>Add New Subject</h2>
+                <p>Let's organize your learning!</p>
+            </div>
+
+            <button type="button" id="closeModalBtn">&times;</button>
+        </div>
+
+        <form id="subjectForm">
+
+            <label for="subjectName">Subject Name</label>
+            <input
+                type="text"
+                id="subjectName"
+                placeholder="e.g. Data Structures"
+                required
+            >
+
+            <label for="subjectDescription">Description</label>
+            <textarea
+                id="subjectDescription"
+                placeholder="Enter a short description..."
+                rows="3"
+            ></textarea>
+
+            <label for="subjectColor">Choose a Subject Color</label>
+            <input
+                type="color"
+                id="subjectColor"
+                value="#2EAF7D"
+            >
+
+            <div class="modal-actions">
+                <button type="button" id="cancelModalBtn">
+                    Cancel
+                </button>
+
+                <button type="submit" id="saveSubjectBtn">
+                    Save Subject
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- MANAGE TOPICS POPUP -->
+
+<div class="modal-overlay" id="topicsModal">
+
+    <div class="subject-modal">
+
+        <div class="modal-header">
+            <div>
+                <h2 id="topicsModalTitle">Manage Topics</h2>
+                <p>Track your learning progress!</p>
+            </div>
+
+            <button type="button" id="closeTopicsModalBtn">
+                &times;
+            </button>
+        </div>
+
+        <!-- Add Topic Form -->
+        <form id="topicForm">
+
+            <label for="topicName">Topic Name</label>
+
+            <input
+                type="text"
+                id="topicName"
+                placeholder="e.g. Introduction to Arrays"
+                required
+            >
+
+            <div class="modal-actions">
+                <button type="submit" id="addTopicBtn">
+                    + Add Topic
+                </button>
+            </div>
+
+        </form>
+
+        <!-- Topics List -->
+        <div class="topics-list-section">
+
+            <h3>Your Topics</h3>
+
+            <div id="topicsList">
+                <!-- Topics will appear here -->
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</section>
+
+
+</main>
+<script src="subjects.js"></script>
+</body>
+</html>

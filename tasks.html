@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Tasks | StudyVerse</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <main class="main-content">
+
+        <!-- Page Header -->
+        <header class="dashboard-header">
+
+            <a href="dashboard.html" class="nav-link">
+                ← Back to Dashboard
+            </a>
+
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <div>
+                <p class="welcome-date">STAY FOCUSED</p>
+
+                <h1>My <span>Tasks</span></h1>
+
+                <p class="welcome-description">
+                    Plan your work, manage your deadlines,
+                    and achieve your goals.
+                </p>
+            </div>
+
+        </section>
+
+
+       
+<!-- TASK MANAGEMENT SECTION -->
+<section class="tasks-section">
+
+    <!-- Section Heading -->
+    <div class="section-heading">
+
+        <div>
+            <h2>All Tasks</h2>
+            <p>Manage your study activities and deadlines.</p>
+        </div>
+
+        <button type="button" id="addTaskBtn">
+            + Add Task
+        </button>
+
+    </div>
+
+
+    <!-- SEARCH AND FILTERS -->
+    <div class="task-filters">
+
+        <input
+            type="search"
+            id="taskSearchInput"
+            placeholder="🔍 Search tasks or subjects..."
+        >
+
+        <select id="taskStatusFilter">
+            <option value="all">All Tasks</option>
+            <option value="pending">Pending</option>
+            <option value="completed">Completed</option>
+        </select>
+
+        <select id="taskPriorityFilter">
+            <option value="all">All Priorities</option>
+            <option value="high">High Priority</option>
+            <option value="medium">Medium Priority</option>
+            <option value="low">Low Priority</option>
+        </select>
+
+    </div>
+
+
+    <!-- TASKS LIST -->
+    <div class="tasks-container" id="tasksContainer">
+
+        <!-- Tasks will appear here dynamically -->
+
+    </div>
+
+</section>
+
+
+
+        <!-- ADD TASK POPUP -->
+        <div class="modal-overlay" id="taskModal">
+
+            <div class="subject-modal">
+
+                <!-- Popup Header -->
+                <div class="modal-header">
+
+                    <div>
+                        <h2>Add New Task</h2>
+                        <p>Plan your next study activity.</p>
+                    </div>
+
+                    <button type="button" id="closeTaskModalBtn">
+                        &times;
+                    </button>
+
+                </div>
+
+                <!-- Task Form -->
+                <form id="taskForm">
+
+                    <label for="taskName">Task Name</label>
+                    <input
+                        type="text"
+                        id="taskName"
+                        placeholder="e.g. Complete DBMS assignment"
+                        required
+                    >
+
+                    <label for="taskSubject">Select Subject</label>
+                    <select id="taskSubject" required>
+                        <option value="">Choose a subject</option>
+                    </select>
+
+                    <label for="taskDueDate">Due Date</label>
+                    <input
+                        type="date"
+                        id="taskDueDate"
+                        required
+                    >
+
+                    <label for="taskPriority">Priority</label>
+                    <select id="taskPriority" required>
+                        <option value="">Choose priority</option>
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+
+                    <!-- Form Buttons -->
+                    <div class="modal-actions">
+
+                        <button type="button" id="cancelTaskBtn">
+                            Cancel
+                        </button>
+
+                        <button type="submit" id="saveTaskBtn">
+                            Save Task
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+
+
+    </main>
+
+    <!-- Tasks JavaScript -->
+    <script src="tasks.js"></script>
+
+</body>
+
+</html>

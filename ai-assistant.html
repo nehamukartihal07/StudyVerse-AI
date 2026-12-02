@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyVerse | AI Assistant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">Study<span>Verse</span></div>
+
+        <nav class="sidebar-nav">
+            <p class="nav-heading">MENU</p>
+            <a href="dashboard.html" class="nav-link"><span>▦</span> Overview</a>
+            <a href="subjects.html" class="nav-link"><span>▤</span> Subjects</a>
+            <a href="tasks.html" class="nav-link"><span>✓</span> Tasks</a>
+            <a href="schedule.html" class="nav-link"><span>▣</span> Schedule</a>
+            <a href="analytics.html" class="nav-link"><span>▥</span> Analytics</a>
+            <a href="notes.html" class="nav-link"><span>▧</span> Notes</a>
+            <a href="ai-assistant.html" class="nav-link active"><span>✧</span> AI Assistant</a>
+
+            <p class="nav-heading">PREFERENCES</p>
+            <a href="settings.html" class="nav-link"><span>⚙</span> Settings</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="profile-avatar">S</div>
+            <div class="profile-info">
+                <h4>Student</h4>
+                <p>My Account</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>AI Study Assistant</h2>
+                <p>Your learning companion.</p>
+            </div>
+        </header>
+
+        <section class="assistant-page">
+
+            <div class="assistant-welcome">
+                <div class="assistant-icon">✧</div>
+                <h1>Hey there, learner!</h1>
+                <p>What would you like help with today?</p>
+            </div>
+
+            <div class="suggested-prompts">
+                <button class="suggestion-btn" data-prompt="Explain a difficult topic in simple words.">
+                    📚 Explain a topic
+                </button>
+
+                <button class="suggestion-btn" data-prompt="Give me some effective study tips.">
+                    💡 Study tips
+                </button>
+
+                <button class="suggestion-btn" data-prompt="Create a revision plan for my exams.">
+                    📝 Revision plan
+                </button>
+
+                <button class="suggestion-btn" data-prompt="Give me a short study motivation message.">
+                    ✨ Motivate me
+                </button>
+            </div>
+
+            <div class="assistant-chat-card">
+
+                <div class="assistant-chat-header">
+                    <div>
+                        <h3>StudyVerse Assistant</h3>
+                        <p>Here to support your learning</p>
+                    </div>
+
+                    <button id="clearChatBtn">Clear Chat</button>
+                </div>
+
+                <div id="chatMessages" class="chat-messages" aria-live="polite">
+                    <div class="chat-message assistant-message">
+                        <div class="message-avatar">✧</div>
+                        <div class="message-bubble">
+                            Hello! I'm your StudyVerse study helper. Ask me about study techniques, revision planning or explanations of common academic topics!
+                        </div>
+                    </div>
+                </div>
+
+                <form id="chatForm" class="chat-input-area">
+                    <input
+                        type="text"
+                        id="chatInput"
+                        placeholder="Ask your study question..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="sendMessageBtn">
+                        Send ➤
+                    </button>
+                </form>
+
+                <p class="assistant-disclaimer">
+                   StudyVerse AI · Powered by Ollama + Llama 3.2
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="ai-assistant.js"></script>
+</body>
+</html>

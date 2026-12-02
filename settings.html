@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyVerse | Settings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">Study<span>Verse</span></div>
+
+        <nav class="sidebar-nav">
+            <p class="nav-heading">MENU</p>
+            <a href="dashboard.html" class="nav-link"><span>▦</span> Overview</a>
+            <a href="subjects.html" class="nav-link"><span>▤</span> Subjects</a>
+            <a href="tasks.html" class="nav-link"><span>✓</span> Tasks</a>
+            <a href="schedule.html" class="nav-link"><span>▣</span> Schedule</a>
+            <a href="analytics.html" class="nav-link"><span>▥</span> Analytics</a>
+            <a href="notes.html" class="nav-link"><span>▧</span> Notes</a>
+            <a href="ai-assistant.html" class="nav-link"><span>✧</span> AI Assistant</a>
+
+            <p class="nav-heading">PREFERENCES</p>
+            <a href="settings.html" class="nav-link active"><span>⚙</span> Settings</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="profile-avatar">S</div>
+            <div class="profile-info">
+                <h4>Student</h4>
+                <p>My Account</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>Settings</h2>
+                <p>Customize your StudyVerse experience.</p>
+            </div>
+        </header>
+
+        <section class="settings-page">
+
+            <div class="schedule-heading">
+                <h1>Account Preferences</h1>
+                <p>Manage your profile and study goals.</p>
+            </div>
+
+            <div class="settings-card">
+                <h2>Profile Settings</h2>
+
+                <form id="settingsForm">
+
+                    <label for="displayName">Display Name</label>
+                    <input type="text" id="displayName"
+                        placeholder="Enter your name" required>
+
+                    <label for="dailyGoal">Daily Study Goal (hours)</label>
+                    <input type="number" id="dailyGoal"
+                        min="1" max="24" required>
+
+                    <label for="weeklyGoal">Weekly Study Goal (hours)</label>
+                    <input type="number" id="weeklyGoal"
+                        min="1" max="168" required>
+
+                    <label for="reminderTime">Preferred Study Reminder</label>
+                    <input type="time" id="reminderTime">
+
+                    <button type="submit" class="settings-save-btn">
+                        Save Settings
+                    </button>
+
+                    <button type="button" id="resetSettingsBtn"
+                        class="settings-reset-btn">
+                        Reset to Defaults
+                    </button>
+
+                </form>
+
+                <p id="settingsMessage"></p>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="settings.js"></script>
+</body>
+</html>

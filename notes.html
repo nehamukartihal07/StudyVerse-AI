@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyVerse | Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">Study<span>Verse</span></div>
+
+        <nav class="sidebar-nav">
+            <p class="nav-heading">MENU</p>
+            <a href="dashboard.html" class="nav-link"><span>▦</span> Overview</a>
+            <a href="subjects.html" class="nav-link"><span>▤</span> Subjects</a>
+            <a href="tasks.html" class="nav-link"><span>✓</span> Tasks</a>
+            <a href="schedule.html" class="nav-link"><span>▣</span> Schedule</a>
+            <a href="analytics.html" class="nav-link"><span>▥</span> Analytics</a>
+            <a href="notes.html" class="nav-link active"><span>▧</span> Notes</a>
+            <a href="ai-assistant.html" class="nav-link"><span>✧</span> AI Assistant</a>
+
+            <p class="nav-heading">PREFERENCES</p>
+            <a href="settings.html" class="nav-link"><span>⚙</span> Settings</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="profile-avatar">S</div>
+            <div class="profile-info">
+                <h4>Student</h4>
+                <p>My Account</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h2>My Notes</h2>
+                <p>Your personal learning notebook.</p>
+            </div>
+        </header>
+
+        <section class="notes-page">
+
+            <div class="schedule-heading">
+                <h1>Study Notes</h1>
+                <p>Write down important concepts and keep your learning organized.</p>
+            </div>
+
+            <div class="notes-form-card">
+                <h2 id="notesFormHeading">Create a New Note</h2>
+
+                <form id="notesForm">
+
+                    <label for="noteTitle">Note Title</label>
+                    <input type="text" id="noteTitle"
+                        placeholder="Example: DBMS Important Concepts" required>
+
+                    <label for="noteSubject">Subject</label>
+                    <select id="noteSubject" required>
+                        <option value="">Select a subject</option>
+                    </select>
+
+                    <label for="noteContent">Your Notes</label>
+                    <textarea id="noteContent"
+                        placeholder="Write your notes here..."
+                        rows="7" required></textarea>
+
+                    <div class="notes-form-buttons">
+                        <button type="submit" id="saveNoteBtn">Save Note</button>
+                        <button type="button" id="cancelEditBtn" hidden>Cancel Edit</button>
+                    </div>
+
+                </form>
+            </div>
+
+            <div class="notes-list-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Saved Notes</h2>
+                        <p id="notesCount">0 notes saved</p>
+                    </div>
+                </div>
+
+                <input type="search" id="notesSearch"
+                    class="notes-search"
+                    placeholder="Search by title, subject or content...">
+
+                <div id="notesList" class="notes-grid"></div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="notes.js"></script>
+</body>
+</html>
